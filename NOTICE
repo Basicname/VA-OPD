@@ -1,0 +1,6 @@
+VA-OPD builds on Vision-OPD and the verl framework.
+The bundled framework retains its original Apache-2.0 license and source notices.
+Vision-OPD: https://arxiv.org/abs/2605.18740
+verl: https://github.com/volcengine/verl
+Visual contrastive decoding: https://arxiv.org/abs/2311.16922
+Model weights and datasets are not distributed in this repository and retain their own licenses.

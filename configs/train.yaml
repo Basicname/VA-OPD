@@ -1,0 +1,16 @@
+# Method configuration; vopd base lives in verl/trainer/config/vopd.yaml.
+defaults:
+  - vopd
+  - _self_
+actor_rollout_ref:
+  actor:
+    self_distillation:
+      distillation_topk: 100
+      distillation_add_tail: false
+      teacher_update_rate: 0.05
+      alpha: 0.5
+      visual_advantage:
+        enable: true
+        lam: 1.0
+        gamma: 0.1
+        noise_alpha_bar: 0.0

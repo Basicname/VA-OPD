@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "python_syntax": {
+    "passed": true,
+    "files": 392
+  },
+  "shell_syntax": {
+    "passed": true,
+    "scripts": 6
+  },
+  "core_numerical_tests": {
+    "passed": true,
+    "tests": 4,
+    "device": "CPU"
+  },
+  "hydra_default": {
+    "passed": true,
+    "config": "configs/train.yaml",
+    "visual_advantage": {
+      "enable": true,
+      "lam": 1.0,
+      "gamma": 0.1,
+      "noise_alpha_bar": 0.0
+    },
+    "distillation_add_tail": false
+  },
+  "hydra_lambda_override": {
+    "passed": true,
+    "lam": 0.5
+  },
+  "hydra_baseline": {
+    "passed": true,
+    "visual_advantage": "absent; disabled"
+  },
+  "citation_yaml_syntax": {
+    "passed": true
+  },
+  "paper_reported_table1": {
+    "passed": true,
+    "rows": 14,
+    "provenance": "Manuscript aggregates; not a new evaluation"
+  },
+  "full_training_rerun": false,
+  "clean_environment_install_tested": false,
+  "all_benchmarks_rerun": false,
+  "original_training_metrics": {
+    "recovered": true,
+    "observations": 132,
+    "selected_steps": 130,
+    "steps_per_scale": 65,
+    "verifier_passed": true,
+    "training_rerun": false
+  },
+  "homepage_cleanup": {
+    "training_figure_removed": true,
+    "author_affiliations_removed": true,
+    "contact_emails_removed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "4B": {
+      "sha256": "e9325357c4446e2913b83217c0039ebd582e527fe34f47889cb63d6ffbb20b20",
+      "bytes": 718286,
+      "metric_records": 67,
+      "duplicate_steps": {
+        "51": 2,
+        "52": 2
+      }
+    },
+    "9B": {
+      "sha256": "093a443a2e2a8a492f0309f4bd16d9ede5ef6bf773ffb1f22be8649c7f0ad26d",
+      "bytes": 645500,
+      "metric_records": 65,
+      "duplicate_steps": {}
+    }
+  },
+  "selection": "Last occurrence for each scale/step; all observations retained separately.",
+  "metric_assignment": "Step, loss and gradient norm are read from the same console-metric line."
+}
