@@ -3,6 +3,8 @@
 Ningyuan Liu · Jusheng Zhang · Qinglin Zeng · Jin Jiang · Wenhao Wang · Keze Wang  
 AAAI 2027 · [arXiv:2612.08163](https://arxiv.org/abs/2612.08163)
 
+**[Checkpoints](https://huggingface.co/VA-OPD)**
+
 **[Experiment records](evidence/README.md) · [Reproduction guide](docs/REPRODUCING.md) · [Evaluation](docs/evaluation/README.md) · [中文](README_zh.md)**
 
 VA-OPD trains a full-image student with a visually amplified EMA-teacher target. The teacher scores the student's rollout under a privileged region crop and a vision-corrupted view. Their token-level gap strengthens visually dependent candidates, while a plausibility gate suppresses unlikely ones. The trained student retains its standard single-pass inference path.

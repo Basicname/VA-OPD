@@ -3,6 +3,8 @@
 Ningyuan Liu · Jusheng Zhang · Qinglin Zeng · Jin Jiang · Wenhao Wang · Keze Wang  
 AAAI 2027 · [arXiv:2612.08163](https://arxiv.org/abs/2612.08163)
 
+**[模型](https://huggingface.co/VA-OPD)**
+
 **[实验记录](evidence/README.md) · [复现指南](docs/REPRODUCING.md) · [评测说明](docs/evaluation/README.md) · [English](README.md)**
 
 VA-OPD 用增强视觉依赖的 EMA 教师分布训练全图学生。教师在同一条学生生成序列上分别读取区域裁剪图和视觉损坏视图，两次预测的 token 级差异用于调整蒸馏目标，可信度门控抑制不合理候选。训练后的学生保持原有的单次前向推理流程。
